@@ -1,0 +1,32 @@
+/* 星站 220 · 240×320 B站图文热榜样式 */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background-color: #0e1322; }
+body { color: #1b2233; font-size: 14px; line-height: 21px; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+a { color: #2f5cff; text-decoration: none; }
+.bar { background-color: #18213c; color: #e7ecff; font-size: 12px; line-height: 22px; height: 22px; padding: 0 8px; overflow: hidden; }
+.bar a { color: #a9bcff; font-size: 12px; }
+.bar .pn { float: right; color: #8f9cc0; font-size: 12px; }
+.hero { background-color: #18213c; color: #ffffff; padding: 14px 12px 12px 12px; }
+.hero .logo { font-size: 24px; font-weight: bold; letter-spacing: 1px; line-height: 30px; }
+.hero .sub { font-size: 11px; color: #93a4d4; line-height: 18px; margin-top: 2px; }
+.wrap { padding: 8px 5px 6px 5px; }
+.notice { color: #b7c2df; font-size: 11px; line-height: 18px; padding: 6px 8px; background-color: #18213c; border: 1px solid #26335c; margin-bottom: 8px; }
+.notice a { color: #ffd479; }
+.vcard { background-color: #fbfaf5; border: 1px solid #d9dbea; padding: 8px 9px 9px 8px; margin-bottom: 8px; }
+.vcover img { display: block; border: 0; margin: 0 auto 6px auto; }
+.noimg { background-color: #e8ebf5; color: #8a93ad; font-size: 11px; text-align: center; line-height: 118px; height: 118px; margin-bottom: 6px; }
+.vt { font-size: 14px; font-weight: bold; color: #14204d; line-height: 20px; margin: 0 0 2px 0; }
+.vm { font-size: 11px; color: #5d6784; line-height: 17px; }
+.vd { font-size: 12px; color: #48526e; line-height: 18px; margin-top: 3px; }
+.vb { font-size: 12px; color: #1a2b6b; line-height: 20px; margin-top: 5px; background-color: #eef2ff; border: 1px solid #b9c6ef; padding: 3px 6px; }
+.vb .bv { font-weight: bold; letter-spacing: 0; }
+.vb .hint { color: #5d6784; font-size: 11px; }
+.nav { margin: 2px 0 2px 0; padding: 5px 2px; font-size: 13px; line-height: 22px; background-color: #18213c; border: 1px solid #26335c; text-align: center; }
+.nav a { color: #cfe0ff; font-size: 13px; padding: 0 7px; }
+.nav span.off { color: #5a678a; font-size: 13px; padding: 0 7px; }
+.nav span.sep { color: #3a4a78; }
+.nav span.pg { color: #93a4d4; font-size: 12px; padding: 0 4px; }
+.foot { color: #6d7898; font-size: 11px; line-height: 17px; text-align: center; padding: 4px 8px 10px 8px; }
+.note { background-color: #fbfaf5; border: 1px solid #d9dbea; color: #26334f; font-size: 13px; line-height: 20px; padding: 8px 9px; margin-bottom: 8px; }
+.note b { color: #14204d; }
+.steps-title { color: #e7ecff; font-size: 14px; font-weight: bold; line-height: 22px; margin: 4px 2px 6px 2px; }
