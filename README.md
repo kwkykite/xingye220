@@ -1,8 +1,10 @@
-# 星页 220
+# 星页 220（镜像仓库）
 
 给 Nokia 220 4G（TA-1148）的 240×320 网页阅读器 —— 用手机自带的 Opera Mini 直接打开，无需安装、无 JavaScript。
 
-**在线书架：https://kwkykite.github.io/xingye220/**
+**在线书架：https://kwkykite.github.io/**
+
+> 正式站点托管在用户站仓库 [kwkykite.github.io](https://github.com/kwkykite/kwkykite.github.io)，本仓库保留同一份站点文件作为镜像。
 
 ## 是什么
 
