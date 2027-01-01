@@ -1,0 +1,48 @@
+/* 星页 220 · 240×320 阅读样式（生成器参数：14px/21px，每行 15 字，每页 9 行） */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background-color: #0e1322; }
+body { color: #1b2233; font-size: 14px; line-height: 21px; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+a { color: #2f5cff; text-decoration: none; }
+
+/* 顶部条：书名 + 页码 */
+.bar { background-color: #18213c; color: #e7ecff; font-size: 12px; line-height: 22px; height: 22px; padding: 0 8px; overflow: hidden; }
+.bar a { color: #a9bcff; font-size: 12px; }
+.bar .pn { float: right; color: #8f9cc0; font-size: 12px; }
+.bar .pg { color: #8f9cc0; font-size: 12px; }
+
+/* 正文卡片 */
+.card { background-color: #fbfaf5; margin: 6px 5px 4px 5px; padding: 9px 8px; border: 1px solid #d9dbea; }
+.tx { margin: 0; padding: 0; color: #1b2233; font-size: 14px; line-height: 21px; letter-spacing: 0px; }
+.hd { font-weight: bold; color: #1a2b6b; }
+
+/* 底部导航 */
+.nav { margin: 0 5px; padding: 5px 2px; font-size: 13px; line-height: 22px; background-color: #18213c; border: 1px solid #26335c; text-align: center; }
+.nav a { color: #cfe0ff; font-size: 13px; padding: 0 7px; }
+.nav span.off { color: #5a678a; font-size: 13px; padding: 0 7px; }
+.nav span.sep { color: #3a4a78; }
+
+/* 封面 / 书目 */
+.hero { background-color: #18213c; color: #ffffff; padding: 14px 12px 12px 12px; }
+.hero .logo { font-size: 24px; font-weight: bold; letter-spacing: 1px; line-height: 30px; }
+.hero .sub { font-size: 11px; color: #93a4d4; line-height: 18px; margin-top: 2px; }
+.wrap { padding: 8px 8px 10px 8px; }
+.bcard { background-color: #fbfaf5; border: 1px solid #d9dbea; padding: 10px 10px 8px 10px; margin-bottom: 8px; }
+.bcard .bt { font-size: 18px; font-weight: bold; color: #14204d; line-height: 26px; }
+.bcard .ba { font-size: 12px; color: #5d6784; line-height: 18px; }
+.bcard .bm { font-size: 11px; color: #7a839d; line-height: 18px; margin: 2px 0 6px 0; }
+.btn { display: inline-block; background-color: #2f5cff; color: #ffffff; font-size: 13px; line-height: 24px; padding: 3px 12px; border: 1px solid #2449d8; }
+.btn2 { display: inline-block; color: #2f5cff; font-size: 12px; line-height: 22px; padding: 2px 6px; border: 1px solid #b9c6ef; background-color: #eef2ff; }
+.notice { color: #8792b3; font-size: 11px; line-height: 17px; padding: 2px 2px 0 2px; }
+.note { background-color: #eef2ff; border: 1px solid #b9c6ef; color: #31406e; font-size: 12px; line-height: 19px; padding: 6px 8px; margin-top: 6px; }
+.book-hero { background-color: #fbfaf5; border: 1px solid #d9dbea; padding: 16px 10px 14px 10px; text-align: center; margin: 8px 5px 8px 5px; }
+.book-hero .kicker { color: #8a93ad; font-size: 11px; line-height: 18px; }
+.book-hero .t { font-size: 26px; font-weight: bold; color: #14204d; line-height: 36px; margin-top: 6px; }
+.book-hero .a { font-size: 13px; color: #5d6784; line-height: 20px; margin-top: 2px; }
+.book-hero .m { font-size: 11px; color: #7a839d; line-height: 18px; margin-top: 8px; }
+.book-hero .go { margin-top: 12px; }
+.book-hero .btn { font-size: 14px; line-height: 26px; padding: 4px 22px; }
+.linkrow { text-align: center; font-size: 12px; line-height: 22px; margin: 4px 0 2px 0; }
+.linkrow a { padding: 0 8px; }
+.foot { color: #6d7898; font-size: 11px; line-height: 17px; text-align: center; padding: 4px 8px 10px 8px; }
+.all-list p { margin: 0 0 8px 0; }
+.all-list .h { font-weight: bold; color: #1a2b6b; }
